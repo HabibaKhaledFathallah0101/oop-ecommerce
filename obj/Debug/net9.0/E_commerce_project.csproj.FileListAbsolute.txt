@@ -1,0 +1,14 @@
+C:\Users\ASUS\source\repos\E_commerce_project\bin\Debug\net9.0\E_commerce_project.exe
+C:\Users\ASUS\source\repos\E_commerce_project\bin\Debug\net9.0\E_commerce_project.deps.json
+C:\Users\ASUS\source\repos\E_commerce_project\bin\Debug\net9.0\E_commerce_project.runtimeconfig.json
+C:\Users\ASUS\source\repos\E_commerce_project\bin\Debug\net9.0\E_commerce_project.dll
+C:\Users\ASUS\source\repos\E_commerce_project\bin\Debug\net9.0\E_commerce_project.pdb
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\E_commerce_project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\E_commerce_project.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\E_commerce_project.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\E_commerce_project.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\E_commerce_project.dll
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\refint\E_commerce_project.dll
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\E_commerce_project.pdb
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\E_commerce_project.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\E_commerce_project\obj\Debug\net9.0\ref\E_commerce_project.dll
